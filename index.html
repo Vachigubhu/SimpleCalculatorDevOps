@@ -30,9 +30,10 @@
     form.addEventListener("submit", function (event) {
       event.preventDefault();
 
-      const sum = first.valueAsNumber + second.valueAsNumber;
+      const sum = add(first.valueAsNumber, second.valueAsNumber);
       result.textContent = "Result: " + sum;
     });
+    <script src="calculator.js"></script>
   </script>
 </body>
 </html>
