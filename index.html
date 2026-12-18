@@ -8,5 +8,31 @@
 <body>
   <h1>Simple Calculator</h1>
   <p>Add two numbers and see their sum.</p>
+
+  <form id="calculator">
+    <label for="first">First number</label>
+    <input id="first" type="number" step="any" required>
+
+    <label for="second">Second number</label>
+    <input id="second" type="number" step="any" required>
+
+    <button type="submit">Add</button>
+  </form>
+
+  <p id="result" role="status"></p>
+
+  <script>
+    const form = document.getElementById("calculator");
+    const first = document.getElementById("first");
+    const second = document.getElementById("second");
+    const result = document.getElementById("result");
+
+    form.addEventListener("submit", function (event) {
+      event.preventDefault();
+
+      const sum = first.valueAsNumber + second.valueAsNumber;
+      result.textContent = "Result: " + sum;
+    });
+  </script>
 </body>
 </html>
